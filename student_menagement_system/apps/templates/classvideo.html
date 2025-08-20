@@ -1,0 +1,52 @@
+{% extends 'base.html' %}
+{% load static %}
+{% block content %}
+<div class="title-class">
+    <div class="title">
+        <h1>Video Class</h1>
+    </div>
+</div>
+<div class="division">
+    <h2>Click Here:---</h2>
+    <ul>
+        {% for cls in classes %}
+        <li>
+            <a href="{% url 'class_videos' cls.slug %}">
+                {{ cls.classes }}
+            </a>
+        </li>
+        {% endfor %}
+    </ul>
+
+</div>
+<div class="decription">
+    <h1>Decription</h1>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ullam nostrum qui voluptatem fuga praesentium harum ea
+        autem? Voluptates quae, natus consectetur qui molestiae a. Odio labore dolor ducimus minus harum consectetur
+        officiis vel alias doloribus eveniet dolore inventore, dolorem atque ut animi cum laboriosam. Iste debitis fuga
+        assumenda. Suscipit doloribus iure quo repudiandae quam qui est in adipisci odit totam neque quis consequatur
+        quia, molestiae voluptatem rem possimus. Molestiae, quaerat unde tempora aliquid et nostrum consequuntur sed
+        similique eaque omnis ipsam tenetur pariatur voluptates voluptate quod officiis ad debitis! Sequi hic quis
+        facere consequatur sapiente itaque, dignissimos aperiam amet dolor enim expedita placeat voluptas eligendi eaque
+        facilis, ea tempore delectus porro accusantium nobis soluta! Voluptates deserunt iure suscipit non tenetur, a
+        vero autem optio accusamus animi repellat dolore nobis nam eligendi fuga similique quae ab est libero. Non quia,
+        delectus molestiae repellendus voluptatum repudiandae quo praesentium impedit neque odit, eius cupiditate
+        assumenda exercitationem laborum cum sapiente sint quod nisi consequuntur odio minima inventore? Rem eligendi ex
+        sapiente exercitationem iste, omnis, fugit est sunt dolores magni ad commodi quo quasi mollitia molestiae
+        reiciendis non ab? Sint velit reprehenderit ullam odio fugit, quis, deleniti et similique vel fugiat facere,
+        molestiae in voluptate minus? Aliquam exercitationem doloribus dolor consequatur aperiam saepe quas repudiandae
+        sed. Quidem, beatae architecto optio molestias nostrum pariatur. Aut dolor minus molestiae perspiciatis rem
+        dolorum a qui recusandae repudiandae, quibusdam totam neque. Amet qui itaque laborum autem? Ad quibusdam beatae
+        pariatur nam minima deserunt, iusto fugiat libero veritatis odio, nisi, explicabo recusandae labore! Quasi quam
+        neque adipisci suscipit quia voluptatum esse cumque officiis optio, iure sapiente in cupiditate! Quidem
+        consequatur nihil unde magnam necessitatibus aut accusamus repudiandae, optio atque repellendus magni quos
+        numquam molestiae. Molestias assumenda, eius odit, vero cum pariatur voluptas debitis dolorum, nemo quae cumque
+        alias! Nemo, nihil.</p>
+    <a href="index.html" class="back-btn">← Back to Dashboard</a>
+    {% for video in vm %}
+    <a href="{% url 'classupdate' video.id %}">class update</a>
+    {% endfor %}
+
+</div>
+
+{% endblock %}

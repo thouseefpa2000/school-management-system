@@ -1,0 +1,111 @@
+{% extends 'base.html' %}
+{% load static %}
+{% block content %}
+<div class="grid-container">
+    <div class="header">
+        <div class="header-title">
+            <h1>Class</h1>
+        </div>
+        <div class="header-middle">
+            <form action="">
+                <input type="text" placeholder="search">
+                <a href="">
+                    <span class="material-icons-outlined">
+                        search
+                    </span></a>
+            </form>
+
+        </div>
+        <div class="header-right">
+            <span class="material-icons-outlined">
+                account_circle
+            </span>
+            <a href="">Profile</a>
+        </div>
+
+    </div>
+    <aside id="sidebar">
+
+
+        <div class="sidebar-title">
+            <h1>Dashboard</h1>
+        </div>
+        <div class="sidebar-list">
+            <ul>
+                <li class="sidebar-list-item"><a href="assignments.html"><span class="material-icons-outlined">
+                            assignment
+                        </span>Assignment</a></li>
+                <li class="sidebar-list-item"><a href="pratice.html"><span class="material-icons-outlined">
+                            note
+                        </span>Notes</a></li>
+                <li class="sidebar-list-item"><a href="{% url 'classslt' %}"><span class="material-icons-outlined">
+                            video_label
+                        </span>Video class</a></li>
+                <li class="sidebar-list-item"><a href=""><span class="material-icons-outlined">
+                            question_mark
+                        </span>question</a></li>
+                <li class="sidebar-list-item"><a href=""><span
+                            class="material-icons-outlined">library_add</span></a>Library</li>
+                <li class="sidebar-list-item"><a href=""><span class="material-icons-outlined">logout</span></a>Logout
+                </li>
+            </ul>
+        </div>
+
+    </aside>
+    <div class="main">
+        <div class="main-title">
+            <h2>Class and Assignment</h2>
+        </div>
+        <div class="main-cards">
+            <div class="card">
+                <div class="card-liner">
+                    <h3>CLASS</h3>
+                    <span class="material-icons-outlined">group</span>
+                </div>
+                <h1><a href="">WATCH</a></h1>
+            </div>
+
+            <div class="card">
+                <div class="card-liner">
+                    <h3>Assignment</h3>
+                    <span class="material-icons-outlined">group</span>
+                </div>
+                <h1><a href="">WATCH</a></h1>
+            </div>
+            <div class="card">
+                <div class="card-liner">
+                    <h3>Question</h3>
+                    <span class="material-icons-outlined">group</span>
+                </div>
+                <h1><a href="">Pratice</a></h1>
+            </div>
+
+            <div class="card">
+                <div class="card-liner">
+                    <h3>Notes</h3>
+                    <span class="material-icons-outlined">group</span>
+                </div>
+                <h1><a href="">WATCH</a></h1>
+            </div>
+        </div>
+
+
+
+        <div class="vid-class">
+            {% for vm in vm %}
+            <h3>{{ vm.divition }} - {{ vm.subject }}</h3>
+            <div class="video">
+                
+                <video src="{{ vm.video.url }}" controls autoplay></video>
+            </div>
+            {% empty %}
+            <p>No videos available.</p>
+            {% endfor %}
+            </div>
+        </div>
+        
+    </div>
+
+</div>
+
+{% endblock %}

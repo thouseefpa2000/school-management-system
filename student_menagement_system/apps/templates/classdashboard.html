@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>class</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons+Outlined" rel="stylesheet" />
+</head>
+
+<body>
+    <div class="grid-container">
+        <div class="header">
+            <div class="header-title">
+                <h1>Class</h1>
+            </div>
+            <div class="header-middle">
+                <form action="">
+                    <input type="text" placeholder="search">
+                    <a href="">
+                        <span class="material-icons-outlined">
+                            search
+                        </span></a>
+                </form>
+
+            </div>
+            <div class="header-right">
+                <span class="material-icons-outlined">
+                    account_circle
+                </span>
+                <a href="">Profile</a>
+            </div>
+
+        </div>
+        <aside id="sidebar">
+
+
+            <div class="sidebar-title">
+                <h1>Dashboard</h1>
+            </div>
+            <div class="sidebar-list">
+                <ul>
+                    <li class="sidebar-list-item"><a href=""><span class="material-icons-outlined">
+                                assignment
+                            </span>Assignment</a></li>
+                    <li class="sidebar-list-item"><a href=""><span class="material-icons-outlined">
+                                note
+                            </span>Notes</a></li>
+                    <li class="sidebar-list-item"><a href=""><span class="material-icons-outlined">
+                                video_label
+                            </span>Video class</a></li>
+                    <li class="sidebar-list-item"><a href=""><span class="material-icons-outlined">
+                                question_mark
+                            </span>question</a></li>
+                    <li class="sidebar-list-item"><a href=""><span
+                                class="material-icons-outlined">library_add</span></a>Library</li>
+                    <li class="sidebar-list-item"><a href=""><span
+                                class="material-icons-outlined">logout</span></a>Logout</li>
+                </ul>
+            </div>
+
+        </aside>
+        <div class="main">
+            <div class="main-title">
+                <h2>Class and Assignment</h2>
+            </div>
+            <div class="main-cards">
+                <div class="card">
+                    <div class="card-liner">
+                        <h3>CLASS</h3>
+                        <span class="material-icons-outlined">group</span>
+                    </div>
+                    <h1><a href="">WATCH</a></h1>
+                </div>
+
+                <div class="card">
+                    <div class="card-liner">
+                        <h3>Assignment</h3>
+                        <span class="material-icons-outlined">group</span>
+                    </div>
+                    <h1><a href="">WATCH</a></h1>
+                </div>
+                <div class="card">
+                    <div class="card-liner">
+                        <h3>Question</h3>
+                        <span class="material-icons-outlined">group</span>
+                    </div>
+                    <h1><a href="">Pratice</a></h1>
+                </div>
+
+                <div class="card">
+                    <div class="card-liner">
+                        <h3>Notes</h3>
+                        <span class="material-icons-outlined">group</span>
+                    </div>
+                    <h1><a href="">WATCH</a></h1>
+                </div>
+            </div>
+            <div class="vid-class">
+                <h1>classes</h1>
+                <div class="video">
+                    <video src="img/1422633-hd_1920_810_24fps.mp4" controls="'controls" autoplay="'autoplay"></video>
+                </div>
+                <h1>Assigment</h1>
+                <div class="as-box">
+                    <p>What is Assigment ?. What is the importent of Assigments? have get any Mark Watch Video</p>
+                    <div class="video">
+                        <video src="{{ video.video.url }}" controls="'controls"
+                            autoplay="'autoplay"></video>
+                    </div>
+                </div>
+                <h1>Pratice questions</h1>
+                <div class="as-box">
+                    <p>Previous year question</p>
+                    <div class="video">
+                        <video src="img/1422633-hd_1920_810_24fps.mp4" controls="'controls"
+                            autoplay="'autoplay"></video>
+                    </div>
+                </div>
+                <h1>Note</h1>
+                <div class="as-box">
+                    <p>Notes</p>
+                    <div class="video">
+                        <video src="img/1422633-hd_1920_810_24fps.mp4" controls="'controls"
+                            autoplay="'autoplay"></video>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+</body>
+
+</html>

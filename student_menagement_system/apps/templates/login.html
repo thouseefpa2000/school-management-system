@@ -1,0 +1,39 @@
+{% extends 'base.html' %}
+{% load static %}
+{% block content %}
+
+<body>
+    <div class="container">
+
+        <div class="box">
+            <div class="login">
+                <h1>login</h1>
+                <form action="" method="POST">
+                    {% if messages %}
+                    {% for message in messages %}
+                    <p style="color:red;">{{ message }}</p>
+                    {% endfor %}
+                    {% endif %}
+                    {% csrf_token %}
+                    <input type="text" placeholder="username" name="username" autocapitalize="none" autocomplete="off"
+                        autocorrect="off" spellcheck="false">
+                    <input type="password" name="password" placeholder="password" autocapitalize="none"
+                        autocomplete="off" autocorrect="off" spellcheck="false">
+                    <p>Student Register <a href="{% url 'student_register' %}">here</a></p>
+                    <p>Teacher Register <a href="{% url 'teacher_register' %}">here</a></p>
+                    <div class="btn">
+                        <button type="submit">Submit</button>
+                    </div>
+                </form>
+
+
+            </div>
+            <div class="log-img">
+                <img src="{% static 'img/care-9719575_1280.jpg' %}" alt="">
+            </div>
+
+        </div>
+
+
+    </div>
+    {% endblock %}

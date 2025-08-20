@@ -1,0 +1,29 @@
+{% extends 'base.html' %}
+{% load static %}
+{% block content %}
+
+<div class="student-info">
+    <h1>Student Info </h1>
+{% for sm in sm%}
+    <div class="student-card">
+        {% if tr.photo %}
+        <img src="{{ tr.photo.url }}" alt="profile img">
+        {% else %}
+        <img src="{% static 'default.jpg' %}" alt="default img">
+        {% endif %}
+        <div class="student-name">
+            <h2>{{ sm.name }}</h2>
+        </div>
+        <div class="student-details">
+            <h4>{{ sm.roll_no }}</h4>
+            <h4>Class: {{ sm.st_class }} <span>Divition: {{ sm.division }}</span></h4>
+            <h5>Medium: {{ sm.medium }}</h5>
+        </div>
+    </div>
+{% endfor %}
+
+    <a href="{% url 'index' %}" class="back-btn">← Back to Dashboard</a>
+
+</div>
+
+{% endblock %}

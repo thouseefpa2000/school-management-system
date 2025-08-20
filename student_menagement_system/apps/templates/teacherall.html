@@ -1,0 +1,30 @@
+{% extends 'base.html' %}
+{% load static %}
+{% block content %}
+
+<div class="student-info">
+    <h1>TEACHER INFO</h1>
+{% for tr in tr %}
+    <div class="student-card">
+        <div class="img">
+            {% if tr.photo %}
+                <img src="{{ tr.photo.url }}" alt="profile img">
+            {% else %}
+                <img src="{% static 'default.jpg' %}" alt="default img">
+            {% endif %}
+        </div>
+        <div class="student-name">
+            <h2>{{ tr.name }}</h2>
+        </div>
+        <div class="student-details">
+            <h4>ID: {{ tr.id }}</h4>
+            <h4>Subject: {{ tr.subject }}</h4>
+            <h5>Medium: {{ tr.medium }}</h5>
+            <h5>Salary: {{ tr.salery }}</h5>
+        </div>
+    </div>
+{% endfor %}
+    <a href="{% url 'index' %}" class="back-btn">← Back to Dashboard</a>
+</div>
+
+{% endblock %}
